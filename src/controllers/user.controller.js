@@ -149,13 +149,13 @@ const logoutUser=asyncHandler(async (req,res)=>{
     .status(200)
     .clearCookie("accessToken",options)
     .clearCookie("refreshToken",options)
-    .json{
+    .json(
         new ApiResponse(
             200,
             {},
             "User loggede Out successfully"
         )
-    }
+    )
 })
 
 export {registerUser,loginUser,logoutUser}
